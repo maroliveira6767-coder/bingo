@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogo de Bingo Interativo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎉 Bingo Tradicional (1-75)</h1>
+
+      <div class="draw-panel">
+        <div class="last-drawn">
+          <span>Último Número:</span>
+          <div class="big-ball" id="last-number">--</div>
+        </div>
+
+        <div class="controls">
+          <button id="draw-btn">Sortear Número</button>
+          <button id="reset-btn" class="secondary-btn">Reiniciar Jogo</button>
+        </div>
+      </div>
+
+      <h2>Números Sorteados</h2>
+      <div class="board" id="board"></div>
+
+      <hr />
+
+      <div class="card-section">
+        <h2>Sua Cartela</h2>
+        <button id="new-card-btn" class="secondary-btn">
+          Gerar Nova Cartela
+        </button>
+
+        <div class="bingo-card">
+          <div class="card-header">B</div>
+          <div class="card-header">I</div>
+          <div class="card-header">N</div>
+          <div class="card-header">G</div>
+          <div class="card-header">O</div>
+
+          <div class="card-grid" id="card-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
